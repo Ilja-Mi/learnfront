@@ -8,6 +8,7 @@ import Buttons from './pages/Buttons.vue';
 import Messages from './pages/Messages.vue';
 
 import ChuckNorris from './pages/ChuckNorris.vue';
+import RickAndMorty from './pages/RickAndMorty.vue';
 
 const routes = [
     { path: '/', component: ToDo, name: 'Ülesanded' },
@@ -15,6 +16,7 @@ const routes = [
     { path: '/modals', component: Modals, name: 'Modaalaknad' },
     { path: '/buttons', component: Buttons, name: 'Nupud' },
     { path: '/chuck', component: ChuckNorris, name: 'Chuck Norris' },
+    { path: '/rickandmorty', component: RickAndMorty, name: 'Rick and Morty' },
     { path: '/messages', component: Messages, name: 'Teated' },
 ];
 
