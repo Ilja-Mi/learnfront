@@ -9,6 +9,7 @@ import Messages from './pages/Messages.vue';
 
 import ChuckNorris from './pages/ChuckNorris.vue';
 import RickAndMorty from './pages/RickAndMorty.vue';
+import Weather from './pages/Weather.vue';
 
 const routes = [
     { path: '/', component: ToDo, name: 'Ülesanded' },
@@ -17,6 +18,7 @@ const routes = [
     { path: '/buttons', component: Buttons, name: 'Nupud' },
     { path: '/chuck', component: ChuckNorris, name: 'Chuck Norris' },
     { path: '/rickandmorty', component: RickAndMorty, name: 'Rick and Morty' },
+    { path: '/ilm', component: Weather, name: 'Ilm' },
     { path: '/messages', component: Messages, name: 'Teated' },
 ];
 
